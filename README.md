@@ -21,15 +21,22 @@ Enfocado en **Análisis de Datos**, **Inteligencia Artificial / Aprendizaje Auto
 
 ## Proyectos Destacados
 
-| Proyecto | Tecnologías | Descripción |
-| :--- | :--- | :--- |
-| [**Detección de Anomalías y Aprendizaje No Supervisado**](https://github.com/A-e78/deteccion-anomalias-ml) | Python, Keras/TensorFlow, Scikit-learn, Pandas | Autoencoders, PCA, DBSCAN y Mapas Autoorganizados (SOM) para detección de eventos anómalos y series de tiempo. |
-| [**Pipeline HPC para Colisiones LHC**](https://github.com/A-e78/lhc-pp-spectra-hpc) | C++, PyROOT, Pythia 8, FastJet, SLURM | Simulación Monte Carlo en clúster Linux y análisis estadístico de espectros $p_T$ en colisiones $pp$. |
-| [**Planificación Nutricional con IA (P.A.A.I.)**](https://github.com/A-e78/paai-metaheuristicas-ia) | Python, Algoritmos Genéticos, Recocido Simulado | Optimización combinatoria multiobjetivo para generación de planes nutricionales. |
-| [**Cuantización de Color K-Means en GPU**](https://github.com/A-e78/kmeans-gpu-cupy) | Python, CuPy/CUDA, NumPy | Implementación paralela en GPU de K-Means para segmentación de imágenes y comparativa frente a CPU. |
-| [**Simulación de Sistemas Complejos**](https://github.com/A-e78/simulacion-sistemas-complejos) | Processing, NetLogo, Python | Autómatas de gas de celosía (HPP) para dispersión electromagnética y dinámica de difusión térmica. |
-| [**Galería Educativa WebAR**](https://github.com/A-e78/galeria-ar-secundaria) | Python, HTML/JS, GitHub Pages | Generador automático y despliegue estático de modelos 3D en Realidad Aumentada accesibles por QR. |
-| [**Sistema Offline de Asistencia con Códigos de Barras**](https://github.com/A-e78/asistencia-codigo-barras) | Python, OpenCV, Pyzbar, Pillow | Generación y lectura local de códigos de barras con rotación semanal de registros. |
+
+
+
+| Proyecto | Tecnologías | Evidencia |
+| :--- | :--- | :---: |
+| **Detección de Anomalías y Aprendizaje No Supervisado** | Python, Keras/TensorFlow, Scikit-learn, Pandas | [Reporte y código](https://github.com/A-e78/portafolio-ia-ciencia-datos/tree/main/01_deteccion_anomalias) |
+| **Pipeline HPC para Colisiones LHC** | C++, PyROOT, Pythia 8, FastJet, SLURM | [Reporte y código](https://github.com/A-e78/portafolio-ia-ciencia-datos/tree/main/02_pipeline_hpc_lhc) |
+| **Cuantización de Color K-Means en GPU** | Python, CuPy/CUDA, NumPy | [Reporte y código](https://github.com/A-e78/portafolio-ia-ciencia-datos/tree/main/04_kmeans_gpu_cupy) |
+| **Simulación de Sistemas Complejos** | Processing, NetLogo, Python | [Reporte y código](https://github.com/A-e78/portafolio-ia-ciencia-datos/tree/main/05_sistemas_complejos) |
+| **Sistema Offline de Asistencia (Códigos de Barras)** | Python, OpenCV, Pyzbar, Pillow | [Código](https://github.com/A-e78/portafolio-ia-ciencia-datos/tree/main/06_asistencia_codigo_barras) |
+| **Análisis de Contaminantes en la ZMVM** | Python, Pandas, Visualización | [Reporte y código](https://github.com/A-e78/portafolio-ia-ciencia-datos/tree/main/07_contaminantes_ZMVM) |
+| **Análisis de Comorbilidad COVID-19** | Python, Estadística, ML | [Reporte y código](https://github.com/A-e78/portafolio-ia-ciencia-datos/tree/main/08_comorbilidad_covid) |
+| **Análisis de Datos: Carrera IIMAS** | Python, Limpieza y Visualización | [Reporte y código](https://github.com/A-e78/portafolio-ia-ciencia-datos/tree/main/09_carrera_iimas) |
+| **Mapas Autoorganizados (SOM)** | Python, SOM, Series de Tiempo | [Reporte y código](https://github.com/A-e78/portafolio-ia-ciencia-datos/tree/main/10_mapeos_autoorganizados) |
+| **Galería Educativa WebAR** | Python, HTML/JS, GitHub Pages | [Repo](https://github.com/A-e78/galeria-ar-secundaria) · [Demo](https://a-e78.github.io/galeria-ar-secundaria/) |
+
 
 ---
 
